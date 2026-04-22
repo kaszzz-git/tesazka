@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Azka Bima Pradana - Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #0a1f44, #1e90ff);
+      color: white;
+    }
+    .container {
+      padding: 20px;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .btn {
+      background: white;
+      color: #0a1f44;
+      padding: 10px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      text-align: center;
+      margin-top: 80px;
+    }
+    .section {
+      margin-top: 60px;
+      text-align: center;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      color: #0a1f44;
+      padding: 20px;
+      border-radius: 15px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      padding: 20px;
+      border-top: 1px solid rgba(255,255,255,0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Navbar -->
+    <div class="navbar">
+      <h1>AZKA BIMA PRADANA</h1>
+      <a href="#contact" class="btn">Contact</a>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+      <h2>Hi, I'm Azka 👋</h2>
+      <p>A student who loves technology, creativity, and building cool projects.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+
+    <!-- About -->
+    <div class="section" id="about">
+      <h2>About Me</h2>
+      <p>Hello! My name is Azka Bima Pradana. I am passionate about learning new things, especially in technology and design. I enjoy creating projects like Arduino, websites, and digital designs.</p>
+    </div>
+
+    <!-- Skills -->
+    <div class="section" id="skills">
+      <h2>My Skills</h2>
+      <div class="grid">
+        <div class="card">Arduino</div>
+        <div class="card">Web Development</div>
+        <div class="card">Design Canva</div>
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="section" id="projects">
+      <h2>My Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>ESP32 OLED Project</h3>
+          <p>Project using ESP32 with OLED display.</p>
+        </div>
+        <div class="card">
+          <h3>Canva Templates</h3>
+          <p>Design templates for small businesses.</p>
+        </div>
+        <div class="card">
+          <h3>School Assignments</h3>
+          <p>Various creative school projects.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="section" id="contact">
+      <h2>Contact Me</h2>
+      <p>Email: azka@email.com</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 AZKA BIMA PRADANA. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
